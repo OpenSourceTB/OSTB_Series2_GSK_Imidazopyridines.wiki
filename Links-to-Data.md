@@ -1,0 +1,3 @@
+All OSTB molecules are listed in the [OSTB Database](https://docs.google.com/spreadsheets/d/1VwAvTA0VfRVBMZ9WqEMPaG3YF7-SqBAgjS95NkXJkaE/edit#gid=1341157025). Chemdraw/png files will be on [Github](https://github.com/OpenSourceTB/OSTB-Compounds) under Series 2. Wiki files are [here](https://github.com/OpenSourceTB/Wiki-Files).
+
+The hit: TCMDC143693 ClC1=C(C(NCC2=CC=CS2)=O)N=C3C(C(F)(F)F)=CC(C#N)=CN31 InChI=1S/C15H8ClF3N4OS/c16-12-11(14(24)21-6-9-2-1-3-25-9)22-13-10(15(17,18)19)4-8(5-20)7-23(12)13/h1-4,7H,6H2,(H,21,24) LWIBMEYBVJUXDE-UHFFFAOYSA-N
