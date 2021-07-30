@@ -3,7 +3,7 @@
 TCMDC143693 identified by GSK in a high throughput screen (to be published shortly).
 
 <p align="center">
-  <img width="400" src="https://user-images.githubusercontent.com/78768991/127582420-66db250b-034a-40a1-a1aa-18e30045e645.png">
+  <img width="350" src="https://user-images.githubusercontent.com/78768991/127582420-66db250b-034a-40a1-a1aa-18e30045e645.png">
 </p>
 
 
