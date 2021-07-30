@@ -7,3 +7,5 @@ This is an open source project, so anyone may edit this wiki, but if you do so, 
 For problems/suggestions/discussion for this wiki, create an "Issue".
 
 The wiki will contain links to all the sources of primary data in this project (e.g. lab notebooks, master list of all molecules, biological data etc.).
+
+Licensing is by [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
